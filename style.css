@@ -1,0 +1,190 @@
+
+/* ==============================
+   BASIC RESET
+================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #99aae2 0%,
+        #cfcff7 100%
+    );
+    color: #1a2b49;
+    min-height: 100vh;
+}
+
+
+/* ==============================
+   NAVIGATION
+================================= */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #008080;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #008080;
+}
+
+
+/* ==============================
+   GET STARTED BUTTON
+================================= */
+
+.btn-nav {
+    background-color: #0d5c0d;
+    color: white !important;
+    padding: 9px 18px;
+    border-radius: 20px;
+}
+
+.btn-nav:hover {
+    background-color: #084808;
+}
+
+
+/* ==============================
+   HERO SECTION
+================================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+
+    padding: 70px 50px;
+}
+
+
+/* ==============================
+   HERO TEXT
+================================= */
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+
+/* ==============================
+   MAIN BUTTON
+================================= */
+
+.btn-main {
+    background-color: #008080;
+    color: white;
+
+    padding: 14px 28px;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-main:hover {
+    background-color: #006666;
+}
+
+
+/* ==============================
+   IMAGE
+================================= */
+
+.hero-image {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 400px;
+    height: 400px;
+
+    object-fit: contain;
+}
+
+
+/* ==============================
+   MOBILE
+================================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+
+        padding: 40px 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-image img {
+        width: 300px;
+        height: 300px;
+    }
+}
